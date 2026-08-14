@@ -1,0 +1,84 @@
+<!DOCTYPE html> <!-- Definição que diz ao navegador que o arquivo é html-->
+<html lang="pt-br"> <!-- Idioma da página-->
+
+<head> <!-- cabeçalho, informações para o cabeçalho. Não é visto no site, apenas o título da aba.-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitor</title> <!-- aparece na aba do navegador, Tab title-->
+</head>
+
+<body> <!-- Corpo da página, estrutura. Tudo aqui será visível-->
+    <header> <!--Estrutura do cabeçalho-->
+        <h1>Vitor</h1> <!-- Título maior-->
+
+        <nav> <!-- Seção de navegação do site, menu.-->
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li> <!-- Itens do menu ou lista.-->
+                <li><a href="#projetos">Projetos</a></li>
+                <!-- o #projetos como href é o que vai linkar com o id depois.-->
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="https://google.com.br/" target="_blank">Google</a></li>
+                <!--https:// é o protocolo pra acessar um link externo. target="_blank" é para abrir o link externo em outra aba e não atualizar a atual. BOA PRÁTICA-->
+            </ul> <!-- tópicos, Lista não ordenada para links do menu-->
+        </nav>
+    </header>
+
+    <section id="sobre">
+        <!-- outra seção dentro do corpo da página. id=linkando seções com informações do código (por exemplo, #sobre)-->
+        <h2>Sobre mim</h2> <!-- título menor-->
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ6CbFQJViI6TEeqxmrpej5bPeJCHlmQiy-FKCbGVONA&s=10" title="Imagem de perfil"
+            alt="Imagem de perfil.">
+        <!-- Para adicionar uma imagem. Src= source, ou local onde a imagem está. Alt= texto alternativo que aparecerá caso a imagem não seja encontrada.-->
+
+        <article> <!-- ferramenta para escrever texto.-->
+            <p>Olá, sou Vitor.</p> <!-- texto em si.-->
+        </article>
+
+        <aside>
+
+            <h3>Habilidades</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Javascript</li>
+            </ul>
+
+        </aside>
+
+    </section>
+
+    <section id="projetos">
+
+        <h2>Projetos</h2>
+
+        <article>
+
+            <h3>Portifólio</h3>
+
+            <p>Este é o primeiro site criado por mim.</p>
+        </article>
+    </section>
+
+
+    <footer> <!-- Rodapé da página.-->
+        <p>Direitos reservados ao Vitão</p>
+
+        <section id="contato">
+
+            <h2>Contato</h2>
+
+            <p>Quer um site, liga pro pai!</p>
+
+            <address> <!-- Endereçar a algo.-->
+                E-mail: <a href="mailto:vitao@docaminhao.com">vitao@docaminhao.com</a>
+                <!-- href= atributo ou referência. --> <br> <!-- br é quebra de linha.-->
+                Telefone: <a href="tel:+55666umtapanazureia">666umtapanazureia</a>
+            </address>
+
+        </section>
+    </footer>
+
+</body>
+
+</html>
